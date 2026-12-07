@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/pqnext_logo.png" width="200">
+  <img src="assets/pqnext_logo.png" width="600">
 </p>
 
 # PQ-NEXT Project
